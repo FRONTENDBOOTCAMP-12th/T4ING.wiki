@@ -1,4 +1,4 @@
-# HOME
+# [HOME](https://github.com/FRONTENDBOOTCAMP-12th/T4ING/wiki/T4ING-wiki)
 
 # Ground Rule
 기능요구사항   
