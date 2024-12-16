@@ -20,3 +20,4 @@
 - [코딩 컨벤션](https://github.com/FRONTENDBOOTCAMP-12th/T4ING/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [코딩 컨벤션](https://github.com/FRONTENDBOOTCAMP-12th/T4ING/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [SVG Guide](https://github.com/FRONTENDBOOTCAMP-12th/T4ING/wiki/SVG-Guide)
+- [Lit Guide](https://github.com/FRONTENDBOOTCAMP-12th/T4ING/wiki/Lit-guide)
