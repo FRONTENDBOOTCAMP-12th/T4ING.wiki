@@ -20,6 +20,8 @@
 
 🏷️ Liked (좋았던 점)  
 🏷️ Learned (배운 점)  
+
+- lit의 속성 바인딩 방식과 사용방법을 익혔다.
 🏷️ Lacked (부족했던 점)  
 🏷️ Longed For (바라는 점)
 
