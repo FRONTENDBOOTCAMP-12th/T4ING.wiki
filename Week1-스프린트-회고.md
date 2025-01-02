@@ -29,7 +29,7 @@
 ### 혜림
 
 🏷️ Liked (좋았던 점)  
-  - 수업 때 배운 Typescript Lit 엘리먼트를 적용해볼 수 있었다.
+  - 수업 때 배운 Typescript Lit 엘리먼트를 적용해볼 수 있었다.  
 🏷️ Learned (배운 점)  
 🏷️ Lacked (부족했던 점)  
 
