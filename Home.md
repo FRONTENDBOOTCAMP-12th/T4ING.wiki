@@ -2,7 +2,7 @@
 
 ## 팀원
 
-|                                  [헌주👑](https://github.com/hunzooyun)                                   |                                    [밍큐](https://github.com/MinQyu)                                     |                                   [혜림](https://github.com/gofla1996)                                    |                                   [혜미](https://github.com/bohyemian)                                   |
+|                                  [헌주👑](https://github.com/hunzooyun)                                   |                                    [밍큐](https://github.com/MinQyu)                                     |                                   [혜림](https://github.com/mintnaka)                                    |                                   [혜미](https://github.com/bohyemian)                                   |
 | :-------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------: |
 | <img src="https://avatars.githubusercontent.com/u/182225803?v=4" height="100" style="border-radius:50%;"> | <img src="https://avatars.githubusercontent.com/u/78997415?v=4" height="100" style="border-radius:50%;"> | <img src="https://avatars.githubusercontent.com/u/127684309?v=4" height="100" style="border-radius:50%;"> | <img src="https://avatars.githubusercontent.com/u/31885579?v=4" height="100" style="border-radius:50%;"> |
 
